@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\VR labs\\lab2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{263BDF5D-8E52-AEFC-A64C-7D9B2C40A606}|Assembly-CSharp.csproj|D:\\VR labs\\lab2\\assets\\cylinderbraker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{263BDF5D-8E52-AEFC-A64C-7D9B2C40A606}|Assembly-CSharp.csproj|solutionrelative:assets\\cylinderbraker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{263BDF5D-8E52-AEFC-A64C-7D9B2C40A606}|Assembly-CSharp.csproj|D:\\VR labs\\lab2\\assets\\remover.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{263BDF5D-8E52-AEFC-A64C-7D9B2C40A606}|Assembly-CSharp.csproj|solutionrelative:assets\\remover.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{263BDF5D-8E52-AEFC-A64C-7D9B2C40A606}|Assembly-CSharp.csproj|D:\\VR labs\\lab2\\assets\\smoothcollision.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{263BDF5D-8E52-AEFC-A64C-7D9B2C40A606}|Assembly-CSharp.csproj|solutionrelative:assets\\smoothcollision.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{263BDF5D-8E52-AEFC-A64C-7D9B2C40A606}|Assembly-CSharp.csproj|D:\\VR labs\\lab2\\assets\\newmonobehaviourscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{263BDF5D-8E52-AEFC-A64C-7D9B2C40A606}|Assembly-CSharp.csproj|solutionrelative:assets\\newmonobehaviourscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{263BDF5D-8E52-AEFC-A64C-7D9B2C40A606}|Assembly-CSharp.csproj|d:\\vr labs\\lab2\\assets\\rainmove.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{263BDF5D-8E52-AEFC-A64C-7D9B2C40A606}|Assembly-CSharp.csproj|solutionrelative:assets\\rainmove.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{263BDF5D-8E52-AEFC-A64C-7D9B2C40A606}|Assembly-CSharp.csproj|D:\\VR labs\\lab2\\assets\\timer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{263BDF5D-8E52-AEFC-A64C-7D9B2C40A606}|Assembly-CSharp.csproj|solutionrelative:assets\\timer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{263BDF5D-8E52-AEFC-A64C-7D9B2C40A606}|Assembly-CSharp.csproj|D:\\VR labs\\lab2\\assets\\creator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{263BDF5D-8E52-AEFC-A64C-7D9B2C40A606}|Assembly-CSharp.csproj|solutionrelative:assets\\creator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{263BDF5D-8E52-AEFC-A64C-7D9B2C40A606}|Assembly-CSharp.csproj|D:\\VR labs\\lab2\\assets\\restartbutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{263BDF5D-8E52-AEFC-A64C-7D9B2C40A606}|Assembly-CSharp.csproj|solutionrelative:assets\\restartbutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RainMove.cs",
+              "DocumentMoniker": "D:\\VR labs\\lab2\\Assets\\RainMove.cs",
+              "RelativeDocumentMoniker": "Assets\\RainMove.cs",
+              "ToolTip": "D:\\VR labs\\lab2\\Assets\\RainMove.cs",
+              "RelativeToolTip": "Assets\\RainMove.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T18:21:29.575Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Timer.cs",
+              "DocumentMoniker": "D:\\VR labs\\lab2\\Assets\\Timer.cs",
+              "RelativeDocumentMoniker": "Assets\\Timer.cs",
+              "ToolTip": "D:\\VR labs\\lab2\\Assets\\Timer.cs",
+              "RelativeToolTip": "Assets\\Timer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T10:04:48.878Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Creator.cs",
+              "DocumentMoniker": "D:\\VR labs\\lab2\\Assets\\Creator.cs",
+              "RelativeDocumentMoniker": "Assets\\Creator.cs",
+              "ToolTip": "D:\\VR labs\\lab2\\Assets\\Creator.cs",
+              "RelativeToolTip": "Assets\\Creator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T11:29:57.193Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RestartButton.cs",
+              "DocumentMoniker": "D:\\VR labs\\lab2\\Assets\\RestartButton.cs",
+              "RelativeDocumentMoniker": "Assets\\RestartButton.cs",
+              "ToolTip": "D:\\VR labs\\lab2\\Assets\\RestartButton.cs",
+              "RelativeToolTip": "Assets\\RestartButton.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T10:29:09.707Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SmoothCollision.cs",
+              "DocumentMoniker": "D:\\VR labs\\lab2\\Assets\\SmoothCollision.cs",
+              "RelativeDocumentMoniker": "Assets\\SmoothCollision.cs",
+              "ToolTip": "D:\\VR labs\\lab2\\Assets\\SmoothCollision.cs",
+              "RelativeToolTip": "Assets\\SmoothCollision.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T09:51:49.012Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Remover.cs",
+              "DocumentMoniker": "D:\\VR labs\\lab2\\Assets\\Remover.cs",
+              "RelativeDocumentMoniker": "Assets\\Remover.cs",
+              "ToolTip": "D:\\VR labs\\lab2\\Assets\\Remover.cs",
+              "RelativeToolTip": "Assets\\Remover.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T09:44:48.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CylinderBraker.cs",
+              "DocumentMoniker": "D:\\VR labs\\lab2\\Assets\\CylinderBraker.cs",
+              "RelativeDocumentMoniker": "Assets\\CylinderBraker.cs",
+              "ToolTip": "D:\\VR labs\\lab2\\Assets\\CylinderBraker.cs",
+              "RelativeToolTip": "Assets\\CylinderBraker.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T15:25:16.869Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NewMonoBehaviourScript.cs",
+              "DocumentMoniker": "D:\\VR labs\\lab2\\Assets\\NewMonoBehaviourScript.cs",
+              "RelativeDocumentMoniker": "Assets\\NewMonoBehaviourScript.cs",
+              "ToolTip": "D:\\VR labs\\lab2\\Assets\\NewMonoBehaviourScript.cs",
+              "RelativeToolTip": "Assets\\NewMonoBehaviourScript.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T14:51:40.918Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
